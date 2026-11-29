@@ -1,0 +1,4 @@
+-r requirements.txt
+flake8==7.5.0
+pytest==9.2.0
+autopep8==2.3.2
